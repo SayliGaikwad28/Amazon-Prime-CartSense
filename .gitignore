@@ -1,0 +1,17 @@
+
+# Temporary files
+*.tmp
+*.log
+~$*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Environment files
+.env
+
+# System files
+.DS_Store
+Thumbs.db
