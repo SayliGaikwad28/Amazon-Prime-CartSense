@@ -1,17 +1,17 @@
-
-# Temporary files
-*.tmp
-*.log
-~$*.xlsx
-
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
 venv/
 
-# Environment files
-.env
+# SQLite temporary files
+*.db-journal
+*.sqlite-journal
 
-# System files
+# Excel temporary/lock files
+~$*.xlsx
+
+# OS/editor files
 .DS_Store
 Thumbs.db
+.vscode/
